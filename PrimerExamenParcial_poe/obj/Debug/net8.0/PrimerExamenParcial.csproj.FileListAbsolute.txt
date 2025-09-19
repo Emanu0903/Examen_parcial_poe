@@ -1,0 +1,14 @@
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\bin\Debug\net8.0\PrimerExamenParcial.exe
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\bin\Debug\net8.0\PrimerExamenParcial.deps.json
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\bin\Debug\net8.0\PrimerExamenParcial.runtimeconfig.json
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\bin\Debug\net8.0\PrimerExamenParcial.dll
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\bin\Debug\net8.0\PrimerExamenParcial.pdb
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.AssemblyInfoInputs.cache
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.AssemblyInfo.cs
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.csproj.CoreCompileInputs.cache
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.dll
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\refint\PrimerExamenParcial.dll
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.pdb
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\PrimerExamenParcial.genruntimeconfig.cache
+C:\Users\HP\Dropbox\UNIVO_2025_ING.SOFT\CICLO-04\Programacion_orientada_ a_ eventos\PrimerExamenParcial\obj\Debug\net8.0\ref\PrimerExamenParcial.dll
